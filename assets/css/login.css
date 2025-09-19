@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Brush Script MT", cursive;
+}
+
+.body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.h2 {
+  text-align: center;
+}
+
+.card {
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form {
+  margin-right: 20px;
+  margin-top: 30px;
+  margin-left: 10px;
+}
+
+.img {
+  width: 100%;
+  height: auto;
+}
+
+.btn-signup {
+  padding: 10px;
+  border-radius: var(--btn-border-radius, 9999999px);
+  text-decoration: none;
+  color: rgb(23, 23, 23);
+  background-color: rgba(178, 178, 178, 0.367);
+}
+.btn-signup:hover {
+  background-color: rgba(178, 178, 178, 0.812);
+  color: rgb(23, 23, 23);
+}
+
+.back {
+  direction: rtl;
+}
+
+.btn-row {
+  justify-content: center;
+  align-items: end;
+}
+
+#toast {
+  visibility: hidden;
+  min-width: 250px;
+  margin-left: -125px;
+  background-color: rgb(152, 152, 152);
+  color: #fff;
+  text-align: center;
+  border-radius: 5px;
+  padding: 16px;
+  position: fixed;
+  z-index: 1;
+  left: 50%;
+  top: 30px;
+  font-size: 17px;
+}
+
+#toast.show {
+  visibility: visible;
+  -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+  animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+/*# sourceMappingURL=login.css.map */
